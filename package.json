@@ -1,12 +1,12 @@
 {
   "name": "insighta-backend",
   "version": "3.0.0",
-  "description": "Insighta Labs+ — Profile Intelligence API with Auth",
+  "description": "Insighta Labs+ \u2014 Profile Intelligence API with Auth",
   "type": "module",
   "private": true,
   "scripts": {
-    "dev": "cross-env NODE_ENV=development nodemon server.js",
-    "start": "cross-env NODE_ENV=production MONGODB_URI=mongodb+srv://alienaattitude:trialends@cluster0.uxsaym5.mongodb.net/?appName=Cluster0 nodemon server.js"
+    "dev": "node init && cross-env NODE_ENV=development nodemon server.js",
+    "start": "node init && cross-env NODE_ENV=production MONGODB_URI=mongodb+srv://alienaattitude:trialends@cluster0.uxsaym5.mongodb.net/?appName=Cluster0 nodemon server.js"
   },
   "dependencies": {
     "axios": "^1.15.0",
